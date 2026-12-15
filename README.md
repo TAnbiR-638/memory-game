@@ -4,6 +4,8 @@ A browser-based card matching game built with HTML, CSS, and JavaScript. Flip ca
 
 **Live demo:** https://tanbir-638.github.io/memory-game/
 
+<img width="554" height="866" alt="image" src="https://github.com/user-attachments/assets/4cb168ae-7fb7-46cf-a3dd-54b6ded82e0b" />
+
 ## Features
 
 - 8 icon pairs in the base 4 x 4 layout
